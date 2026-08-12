@@ -1,0 +1,10 @@
+# Reference & scratch work kept out of the repository
+reference/
+scratch/
+
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db

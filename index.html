@@ -1,0 +1,516 @@
+﻿<!DOCTYPE html>
+<html lang="tr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ŞEHZADE — El İşçiliği İskandinav Lüks Mobilya Üreticisi</title>
+  <meta name="description" content="ŞEHZADE, lüks oteller, restoranlar ve özel konutlar için masif meşe sandalye, ceviz masa, buklet berjer, bar sandalyesi ve özel proje mobilyaları imal eder.">
+  <meta name="keywords" content="mobilya üreticisi, İskandinav mobilya, masif meşe sandalye, lüks berjer, otel mobilyası imalatı, proje mobilyası, Şehzade, Şehzade Mobilya">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23C89D67'><path d='M7 13h10V4c0-1.1-.9-2-2-2H9c-1.1 0-2 .9-2 2v9zm12 2H5c-1.1 0-2 .9-2 2v3c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2v-3c0-1.1-.9-2-2-2z'/></svg>">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Fonts: preconnect + stylesheet (loaded in <head> to avoid FOUC; replaces the CSS @import) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="header" id="mainHeader">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="#" class="logo">
+        <img src="images/sehzade.webp" alt="Şehzade Mobilya" style="height: 75px; width: auto; object-fit: contain;">
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#hero" class="nav-link active">Anasayfa</a>
+          </li>
+          
+          <li class="nav-item">
+            <a href="products.html" class="nav-link">
+              Ürünler
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </a>
+
+            <!-- Mega Menu -->
+            <div class="mega-menu">
+              <div>
+                <h4 class="mega-col-title">Yatak Odası</h4>
+                <ul class="mega-list">
+                  <li><a href="products.html?cat=Yatak Odası">Yatak Odası Takımları</a></li>
+                  <li><a href="products.html?cat=Yatak Odası">Karyola & Baza</a></li>
+                  <li><a href="products.html?cat=Yatak Odası">Komodin</a></li>
+                  <li><a href="products.html?cat=Yatak Odası">Şifonyer & Gardırop</a></li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 class="mega-col-title">Yemek Odası</h4>
+                <ul class="mega-list">
+                  <li><a href="products.html?cat=Yemek Odası Takımları">Yemek Odası Takımları</a></li>
+                  <li><a href="products.html?cat=Yemek Masaları">Yemek Masaları</a></li>
+                  <li><a href="products.html?cat=Sandalyeler">Sandalyeler</a></li>
+                  <li><a href="products.html?cat=Yemek Odası">Büfe & Vitrin</a></li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 class="mega-col-title">Genç Odası</h4>
+                <ul class="mega-list">
+                  <li><a href="products.html?cat=Genç Odası Takımı">Genç Odası Takımı</a></li>
+                  <li><a href="products.html?cat=Çalışma Masası">Çalışma Masası</a></li>
+                  <li><a href="products.html?cat=Şifonyer">Şifonyer</a></li>
+                  <li><a href="products.html?cat=Komodin">Komodin</a></li>
+                  <li><a href="products.html?cat=Dolap">Dolap</a></li>
+                </ul>
+              </div>
+
+              <div>
+                <h4 class="mega-col-title">Tekli Ürünler</h4>
+                <ul class="mega-list">
+                  <li><a href="products.html?cat=Tekli Ürünler">Berjer & Koltuklar</a></li>
+                  <li><a href="products.html?cat=Tekli Ürünler">Orta Sehpa</a></li>
+                  <li><a href="products.html?cat=Tekli Ürünler">Ayna</a></li>
+                  <li><a href="products.html?cat=Tekli Ürünler">Ahşap Aksesuarlar</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item">
+            <a href="#about" class="nav-link">Hakkımızda</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" onclick="openProjectsModal(); return false;" class="nav-link">Projeler</a>
+          </li>
+          <li class="nav-item">
+            <a href="#footer" class="nav-link">İletişim</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="header-actions">
+        <button class="btn-icon" id="searchOpenBtn" title="Katalogda Ara">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+
+        <a href="#" onclick="triggerCatalogDownload(); return false;" class="btn btn-outline" style="padding: 0.6rem 1.1rem; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 0.4rem; text-decoration: none; cursor: pointer;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Katalog
+        </a>
+
+        <button class="btn btn-outline" id="kurulumBtn" onclick="openKurulumModal()" style="padding: 0.6rem 1.1rem; font-size: 0.82rem; display: inline-flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+          </svg>
+          Kurulum
+        </button>
+
+        <button class="btn-icon mobile-menu-toggle" id="mobileMenuToggleBtn" onclick="toggleMobileMenu()" title="Menü">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Section 1: Hero — Full-Screen Before/After Karşılaştırma (#hero) -->
+  <section class="hero" id="hero">
+    <div class="hero-compare-wrap">
+      <div id="heroBeforeAfter" class="hero-compare" data-before-after
+           data-before-image="images/urunler/hero dis.jpg"
+           data-after-image="images/urunler/hero ic.jpg"
+           data-before-label="Öncesi"
+           data-after-label="Sonrası"
+           data-initial="50"></div>
+
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <div class="hero-tag hero-anim hero-anim-1">30+ YILLIK DENEYİM</div>
+        <h1 class="hero-title hero-anim hero-anim-2">Yaşam Alanınızı Siz Tasarlayın</h1>
+        <p class="hero-subtitle hero-anim hero-anim-3">
+          Birbirinden farklı modülleri dilediğiniz gibi bir araya getirerek size özel dolap sistemleri oluşturun. Seçin, birleştirin, tasarlayın.
+        </p>
+        <div class="hero-ctas hero-anim hero-anim-4">
+          <a href="products.html" class="btn btn-primary btn-hero">
+            Ürünleri Keşfet
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#about" class="btn btn-ghost btn-hero">ŞEHZADE'yi Keşfet</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Decorative divider between Hero and Hakkımızda -->
+  <div class="section-divider" aria-hidden="true">
+    <span class="section-divider-line"></span>
+    <span class="section-divider-ornament"></span>
+    <span class="section-divider-line"></span>
+  </div>
+
+  <!-- Section 2: Özel Hakkımızda Alanı (#about) -->
+  <section class="about-custom-section" id="about">
+    <div class="about-custom-inner">
+      <div class="about-media" aria-hidden="true">
+        <div class="about-media-glow"></div>
+        <div class="about-media-ring"></div>
+        <img src="images/about-hakkimda.webp" alt="Şehzade Mobilya Hakkımızda" class="about-bg-furniture" loading="lazy">
+      </div>
+
+      <div class="about-custom-content">
+        <h2 class="about-custom-title">HAKKIMIZDA</h2>
+        
+        <p class="about-custom-p">
+          30 yılı aşkın sektör tecrübesiyle Şehzade Mobilya, yaşam alanlarına konfor, estetik ve kalite kazandıran mobilya çözümleri sunmaktadır. Kurulduğu günden bu yana müşteri memnuniyetini temel ilke edinen firmamız; yatak, baza, başlık ve tamamlayıcı mobilya ürünlerinde modern tasarım anlayışını üstün işçilikle bir araya getirmektedir.
+        </p>
+
+        <p class="about-custom-p">
+          Üretimin her aşamasında kaliteli malzemeler ve güncel üretim teknolojilerini kullanan Şehzade Mobilya, dayanıklı, şık ve fonksiyonel ürünleriyle hem bireysel hem de kurumsal müşterilerine güvenilir çözümler sunmaktadır. Değişen yaşam trendlerini yakından takip ederek yenilikçi tasarımlar geliştiren firmamız, her zevke ve ihtiyaca uygun ürün yelpazesiyle yaşam alanlarını daha konforlu hale getirmeyi hedeflemektedir.
+        </p>
+
+        <p class="about-custom-p">
+          Müşterilerimize en iyi hizmeti sunabilmek adına ürünlerimizi geniş bir yelpazede çeşitlendiriyor; baza, yatak, başlık ve dekorasyon ürünlerinde birçok model ve renk seçeneği sunuyoruz. Siz de Şehzade Mobilya kalitesini yaşam alanlarınıza taşıyın, konforu ve zarafeti birlikte keşfedin.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / İletişim Section (Modern Lighter Glassmorphic Style) -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="logo-text" style="color: var(--color-primary);">ŞEHZADE</span>
+          <p style="margin-top: 1rem; font-size: 0.88rem; line-height: 1.7; color: var(--color-text-muted);">
+            Uluslararası otel, restoran ve mimari projeler için masif meşe, siyah ceviz ve özel proje döşemeleri üreten birinci sınıf İskandinav mobilya imalatçısı.
+          </p>
+          <div style="display: flex; gap: 1rem; margin-top: 1.5rem;">
+            <a href="https://api.whatsapp.com/send?phone=905525795151" target="_blank" class="btn-icon" style="background: var(--color-card); color: var(--color-primary); border-color: var(--color-border);" title="WhatsApp İletişim">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            </a>
+            <a href="mailto:info@sehzademobilya.com.tr" class="btn-icon" style="background: var(--color-card); color: var(--color-primary); border-color: var(--color-border);" title="E-Posta Gönder">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Hızlı Menü</h4>
+          <ul class="footer-links">
+            <li><a href="#hero">Anasayfa</a></li>
+            <li><a href="products.html">Ürün Kataloğu</a></li>
+            <li><a href="#about">Mirasımız & Sanatımız</a></li>
+            <li><a href="#" onclick="openProjectsModal(); return false;">Tamamlanan Projeler</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Ürün Kategorileri</h4>
+          <ul class="footer-links">
+            <li><a href="products.html?cat=Yatak Odası">Yatak Odası</a></li>
+            <li><a href="products.html?cat=Yemek Odası">Yemek Odası</a></li>
+            <li><a href="products.html?cat=Genç Odası">Genç Odası</a></li>
+            <li><a href="products.html?cat=Tekli Ürünler">Tekli Ürünler</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Fabrika & Genel Merkez</h4>
+          <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0.8rem; color: var(--color-text-muted);">
+            Çobançeşme Mahallesi Sanayi Caddesi No: 70 Acar Sanayi zemin kat No: 1 Bahçelievler İstanbul
+          </p>
+          <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0.8rem; color: var(--color-secondary); font-weight: 500;">
+            📞 <a href="tel:+905525795151" style="color: inherit;">+90 552 579 51 51</a><br>
+            ✉️ <a href="mailto:info@sehzademobilya.com.tr" style="color: inherit;">info@sehzademobilya.com.tr</a>
+          </p>
+          <div style="font-size: 0.8rem; color: var(--color-text-muted); line-height: 1.5; border-top: 1px solid var(--color-border); padding-top: 0.6rem;">
+            <strong style="color: var(--color-primary); display: block; margin-bottom: 0.2rem;">İş Saatleri:</strong>
+            Pazartesi – Cuma: 08:30 – 19:00<br>
+            Cumartesi: 08:30 – 15:00<br>
+            Pazar: Kapalı
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ŞEHZADE Mobilya Sanayi ve Ticaret A.Ş. Tüm hakları saklıdır.</span>
+        <div>
+          <span style="margin-right: 1.5rem;">FSC Sertifikalı Ahşap</span>
+          <span>ISO 9001 Kalite Onaylı</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Modals HTML (Türkçe)
+       ========================================================================== -->
+
+  <!-- Products Catalog Modal -->
+  <div class="modal-backdrop" id="productsModalBackdrop">
+    <div class="modal-box" style="max-width: 1100px; width: 95%; max-height: 90vh; overflow-y: auto; padding: 2.5rem;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('productsModalBackdrop')">✕</button>
+      <div class="section-title-wrap" style="text-align: left; margin-bottom: 2rem;">
+        <span class="section-tag">Öne Çıkan Tasarımlar</span>
+        <h2 class="section-title" style="font-size: 2rem;">İskandinav Ürün Koleksiyonu</h2>
+        <p class="section-subtitle">Masif meşe sandalyeler, ceviz yemek masaları, buklet berjerler ve dış mekan tasarımları.</p>
+      </div>
+
+      <!-- Filter Bar inside Modal -->
+      <div class="catalog-filter-bar" style="margin-bottom: 2rem;">
+        <div class="filter-group" id="modalCategoryFilterBtns">
+          <button class="filter-btn active" data-cat="All" onclick="filterModalCatalog('All')">Tüm Ürünler</button>
+          <button class="filter-btn" data-cat="Yatak Odası" onclick="filterModalCatalog('Yatak Odası')">Yatak Odası</button>
+          <button class="filter-btn" data-cat="Yemek Odası" onclick="filterModalCatalog('Yemek Odası')">Yemek Odası</button>
+          <button class="filter-btn" data-cat="Yemek Odası Takımları" onclick="filterModalCatalog('Yemek Odası Takımları')">Yemek Odası Takımları</button>
+          <button class="filter-btn" data-cat="Sandalyeler" onclick="filterModalCatalog('Sandalyeler')">Sandalyeler</button>
+          <button class="filter-btn" data-cat="Yemek Masaları" onclick="filterModalCatalog('Yemek Masaları')">Yemek Masaları</button>
+          <button class="filter-btn" data-cat="Genç Odası" onclick="filterModalCatalog('Genç Odası')">Genç Odası</button>
+          <button class="filter-btn" data-cat="Genç Odası Takımı" onclick="filterModalCatalog('Genç Odası Takımı')">Genç Odası Takımı</button>
+          <button class="filter-btn" data-cat="Çalışma Masası" onclick="filterModalCatalog('Çalışma Masası')">Çalışma Masası</button>
+          <button class="filter-btn" data-cat="Şifonyer" onclick="filterModalCatalog('Şifonyer')">Şifonyer</button>
+          <button class="filter-btn" data-cat="Dolap" onclick="filterModalCatalog('Dolap')">Dolap</button>
+          <button class="filter-btn" data-cat="Komodin" onclick="filterModalCatalog('Komodin')">Komodin</button>
+          <button class="filter-btn" data-cat="Tekli Ürünler" onclick="filterModalCatalog('Tekli Ürünler')">Tekli Ürünler</button>
+        </div>
+      </div>
+
+      <!-- Products Grid inside Modal -->
+      <div class="products-grid" id="modalProductsGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects Portfolio Modal -->
+  <div class="modal-backdrop" id="projectsModalBackdrop">
+    <div class="modal-box" style="max-width: 1100px; width: 95%; max-height: 90vh; overflow-y: auto; padding: 2.5rem;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('projectsModalBackdrop')">✕</button>
+      <div class="section-title-wrap" style="text-align: left; margin-bottom: 2rem;">
+        <span class="section-tag">Uluslararası Portföy</span>
+        <h2 class="section-title" style="font-size: 2rem;">Tamamlanan Mimari Projeler</h2>
+        <p class="section-subtitle">5 yıldızlı oteller, Michelin yıldızlı restoranlar ve lüks konut projeleri.</p>
+      </div>
+
+      <!-- Projects Grid inside Modal -->
+      <div class="projects-grid" id="modalProjectsGrid">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View Modal (Detaylı İnceleme Modalı) -->
+  <div class="modal-backdrop" id="quickViewModalBackdrop">
+    <div class="modal-box" id="quickViewModalBox" style="max-width: 920px; padding: 2.5rem;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('quickViewModalBackdrop')">✕</button>
+      <div id="quickViewModalContent">
+        <!-- Dynamic content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div class="modal-backdrop" id="searchModalBackdrop">
+    <div class="modal-box" style="max-width: 650px; padding: 2rem;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('searchModalBackdrop')">✕</button>
+      <h3 class="font-heading" style="font-size: 1.5rem; margin-bottom: 1rem;">Katalogda Ürün Arayın</h3>
+      <input type="text" id="searchInput" class="newsletter-input" style="color: var(--color-text-main); background: var(--color-bg); border-color: var(--color-border); margin-bottom: 1.5rem;" placeholder="Sandalye, ceviz masa, buklet berjer ara..." autofocus>
+      <div id="searchResultsList" style="max-height: 400px; overflow-y: auto;">
+        <!-- Dynamic search results -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalog Download Modal -->
+  <div class="modal-backdrop" id="catalogModalBackdrop">
+    <div class="modal-box" style="max-width: 600px; padding: 2.5rem; text-align: center;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('catalogModalBackdrop')">✕</button>
+      <div class="feature-icon-wrap" style="margin: 0 auto 1.5rem;">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+      </div>
+      <h3 class="font-heading" style="font-size: 1.8rem; margin-bottom: 0.6rem;">2026 Ürün Kataloğunu İndirin</h3>
+      <p style="color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 2rem;">
+        Teknik çizimler, detaylı ölçü şemaları, ahşap cila kartelaları ve yük testi sertifikalarını içeren 84 sayfalık kapsamlı mimari kataloğumuz.
+      </p>
+
+      <form id="catalogDownloadForm" style="display: flex; flex-direction: column; gap: 1rem;">
+        <input type="text" placeholder="Adınız Soyadınız veya Firma Ünvanı" class="select-input" style="width: 100%; border-radius: var(--radius-lg); padding: 0.9rem 1.2rem;" required>
+        <input type="email" placeholder="Kurumsal E-Posta Adresiniz" class="select-input" style="width: 100%; border-radius: var(--radius-lg); padding: 0.9rem 1.2rem;" required>
+        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">
+          PDF Kataloğu İndir (24.8 MB)
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Kurulum Modal (Video İzle) -->
+  <div class="modal-backdrop" id="kurulumModalBackdrop">
+    <div class="modal-box" style="max-width: 800px; padding: 2rem; text-align: center;">
+      <button class="btn-icon modal-close-btn" onclick="closeKurulumModal()">✕</button>
+      
+      <div style="display: inline-flex; align-items: center; justify-content: center; width: 50px; height: 50px; border-radius: 50%; background: rgba(200, 157, 103, 0.15); color: var(--color-primary); margin-bottom: 1rem;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="5 3 19 12 5 21 5 3"></polygon>
+        </svg>
+      </div>
+
+      <h3 class="font-heading" style="font-size: 1.6rem; margin-bottom: 0.4rem;">Ürün Kurulum Videosu</h3>
+      <p style="color: var(--color-text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+        ŞEHZADE Mobilya ürünlerinizin adım adım kolay montaj ve detaylı rehber videosu.
+      </p>
+
+      <div style="position: relative; width: 100%; border-radius: var(--radius-lg); overflow: hidden; background: #000; box-shadow: var(--shadow-lg); border: 1px solid var(--color-border);">
+        <video id="kurulumVideoPlayer" controls style="width: 100%; max-height: 480px; display: block; object-fit: contain;" preload="metadata">
+          <source src="videos/240-3.mp4" type="video/mp4">
+          Tarayıcınız video oynatmayı desteklemiyor.
+        </video>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModalBackdrop">
+    <div class="modal-box" style="max-width: 900px; padding: 2.5rem;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('projectModalBackdrop')">✕</button>
+      <div id="projectModalContent">
+        <!-- Dynamic content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- WhatsApp Order Detail Modal -->
+  <div class="modal-backdrop" id="whatsappModalBackdrop">
+    <div class="modal-box" style="max-width: 600px; padding: 2.5rem; text-align: center;">
+      <button class="btn-icon modal-close-btn" onclick="closeModal('whatsappModalBackdrop')">✕</button>
+      <div style="width: 60px; height: 60px; border-radius: 50%; background: #25D366; color: #FFF; display: flex; align-items: center; justify-content: center; margin: 0 auto 1.2rem;">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+      </div>
+      <h3 class="font-heading" style="font-size: 1.8rem; margin-bottom: 0.6rem;">WhatsApp Sipariş Detayı</h3>
+      <p style="color: var(--color-text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+        Sipariş detaylarınız hazırlandı. WhatsApp'a yönlenebilir veya sipariş metnini kopyalayıp doğrudan mesaj atabilirsiniz.
+      </p>
+
+      <div id="waOrderTextPreview" style="background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 1.2rem; text-align: left; font-size: 0.85rem; font-family: monospace; white-space: pre-wrap; margin-bottom: 1.5rem; max-height: 200px; overflow-y: auto;">
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 0.8rem;">
+        <a id="waDirectLaunchBtn" href="#" target="_blank" class="btn btn-primary" style="background: #25D366; color: #FFF; border: none; padding: 1rem; font-weight: 600; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+          WhatsApp'ta Aç ve Gönder →
+        </a>
+
+        <button class="btn btn-outline" id="waCopyTextBtn" style="padding: 0.9rem;" onclick="copyWaOrderText()">
+          📋 Sipariş Metnini Kopyala
+        </button>
+      </div>
+
+      <div style="margin-top: 1.5rem; font-size: 0.82rem; color: var(--color-text-muted);">
+        Doğrudan Müşteri Hattı: <a href="tel:+905525795151" style="color: var(--color-secondary); font-weight: bold;">+90 552 579 51 51</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer-backdrop" id="mobileDrawerBackdrop" onclick="closeMobileMenu()">
+    <div class="mobile-drawer-box" onclick="event.stopPropagation()">
+      <div class="mobile-drawer-header">
+        <div>
+          <img src="images/sehzade.webp" alt="Şehzade Mobilya" style="height: 44px; width: auto; object-fit: contain;">
+        </div>
+        <button class="btn-icon" onclick="closeMobileMenu()">✕</button>
+      </div>
+
+      <button type="button" class="mobile-drawer-search" onclick="openMobileSearch()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <span>Ürün ara...</span>
+      </button>
+
+      <ul class="mobile-nav-list">
+        <li class="mobile-nav-item">
+          <a href="#hero" onclick="closeMobileMenu()">Anasayfa</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="products.html">
+            📦 Tüm Ürünler
+            <span style="font-size: 0.8rem; color: var(--color-secondary);">Tümü →</span>
+          </a>
+        </li>
+        <li class="mobile-nav-item">
+          <div style="padding: 0.6rem 1rem 0.2rem; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--color-secondary); letter-spacing: 0.1em;">Kategoriler</div>
+          <ul class="mobile-sub-list">
+            <li><a href="products.html?cat=Yatak Odası">• Yatak Odası</a></li>
+            <li><a href="products.html?cat=Yemek Odası">• Yemek Odası</a></li>
+            <li><a href="products.html?cat=Yemek Odası Takımları">• Yemek Odası Takımları</a></li>
+            <li><a href="products.html?cat=Yemek Masaları">• Yemek Masaları</a></li>
+            <li><a href="products.html?cat=Sandalyeler">• Sandalyeler</a></li>
+            <li><a href="products.html?cat=Genç Odası Takımı">• Genç Odası Takımı</a></li>
+            <li><a href="products.html?cat=Çalışma Masası">• Çalışma Masası</a></li>
+            <li><a href="products.html?cat=Şifonyer">• Şifonyer</a></li>
+            <li><a href="products.html?cat=Dolap">• Dolap</a></li>
+            <li><a href="products.html?cat=Komodin">• Komodin</a></li>
+            <li><a href="products.html?cat=Tekli Ürünler">• Tekli Ürünler</a></li>
+          </ul>
+        </li>
+        <li class="mobile-nav-item" style="margin-top: 0.5rem;">
+          <a href="#" onclick="openProjectsModal(); closeMobileMenu(); return false;">🏛️ Mimari Projeler</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#about" onclick="closeMobileMenu()">📖 Hakkımızda</a>
+        </li>
+        <li class="mobile-nav-item">
+          <a href="#footer" onclick="closeMobileMenu()">📞 İletişim</a>
+        </li>
+      </ul>
+
+      <div style="margin-top: auto; padding-top: 1rem; border-top: 1px solid var(--color-border); display: flex; flex-direction: column; gap: 0.6rem;">
+        <button type="button" class="btn btn-outline" onclick="openKurulumModal(); closeMobileMenu();" style="width: 100%; min-height: 48px; padding: 0.9rem; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+          </svg>
+          Kurulum
+        </button>
+        <a href="#" onclick="triggerCatalogDownload(); closeMobileMenu(); return false;" class="btn btn-primary" style="width: 100%; padding: 0.9rem; display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; text-decoration: none; cursor: pointer;">
+          📄 2026 Kataloğunu İndir
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Mobile Bottom Action Bar -->
+  <div class="mobile-bottom-bar">
+    <button class="mobile-bottom-item" onclick="window.location.href='products.html?cat=All'">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span>Ürünler</span>
+    </button>
+    <a href="index.html" class="mobile-bottom-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Anasayfa</span>
+    </a>
+    <button class="mobile-bottom-item" data-tab="projects" onclick="openProjectsModal()">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v16"/><path d="M1 21h22"/></svg>
+      <span>Projeler</span>
+    </button>
+    <a href="https://api.whatsapp.com/send?phone=905525795151" target="_blank" class="mobile-bottom-item" style="color: #25D366;">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></a:path></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- JavaScript Entry -->
+  <script src="before-after-slider.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>body{margin:0}iframe{width:100%;height:100vh;border:0}</style></head>
+<body><iframe id="f" src="products.html"></iframe>
+<script>
+f.onload = function () {
+  setTimeout(function () {
+    try {
+      var d = f.contentDocument;
+      var bd = d.getElementById('productsModalBackdrop');
+      var cs = getComputedStyle(bd);
+      var r = [];
+      r.push('backdrop.active=' + bd.classList.contains('active'));
+      r.push('backdrop.opacity=' + cs.opacity + ' visibility=' + cs.visibility + ' display=' + cs.display);
+      r.push('backdrop rect=' + Math.round(bd.getBoundingClientRect().width) + 'x' + Math.round(bd.getBoundingClientRect().height));
+      var box = bd.querySelector('.modal-box');
+      r.push('modal-box rect=' + (box ? Math.round(box.getBoundingClientRect().width) + 'x' + Math.round(box.getBoundingClientRect().height) : 'none'));
+      r.push('any openModal called: ' + (d.getElementById('modalProductsGrid').innerHTML.length > 0));
+      var openModals = [].slice.call(d.querySelectorAll('.modal-backdrop')).filter(function (b) { return b.classList.contains('active'); });
+      r.push('active backdrops=' + openModals.length);
+      document.body.innerHTML = '<pre>' + r.join('\n') + '</pre>';
+    } catch (e) { document.body.innerHTML = '<pre>ERR ' + e.message + '</pre>'; }
+  }, 2500);
+};
+</script></body></html>
