@@ -1,0 +1,25 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // FOUNDATION PLACEHOLDER: replace only after the owner approves a preview Worker name.
+ "name": "sehzade-preview",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-08-14",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS",
+  },
+  // FOUNDATION PLACEHOLDERS: these must never be replaced with production resources in this phase.
+"d1_databases": [
+  {
+    "binding": "DB",
+    "database_name": "sehzade-preview-db",
+    "database_id": "41f464c2-d6f3-4b2d-af42-504848a67a9f",
+    "migrations_dir": "db/migrations"
+  }
+],
+
+  "images": {
+    "binding": "IMAGES",
+  },
+}

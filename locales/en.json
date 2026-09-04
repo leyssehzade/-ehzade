@@ -1,0 +1,314 @@
+{
+  "siteName": "ŞEHZADE",
+  "meta": {
+    "home": {
+      "title": "ŞEHZADE — Handcrafted Scandinavian Luxury Furniture Manufacturer",
+      "description": "ŞEHZADE manufactures solid oak chairs, walnut tables, bouclé armchairs, bar stools and special project furniture for luxury hotels, restaurants and private residences.",
+      "keywords": "furniture manufacturer, Scandinavian furniture, solid oak chair, luxury armchair, hotel furniture manufacturing, project furniture, Şehzade, Şehzade Furniture"
+    },
+    "products": {
+      "title": "Product Collection | ŞEHZADE Furniture",
+      "description": "ŞEHZADE manufactures solid oak chairs, walnut tables, bouclé armchairs, bar stools and special project furniture for luxury hotels, restaurants and private residences.",
+      "keywords": "furniture manufacturer, Scandinavian furniture, solid oak chair, luxury armchair, hotel furniture manufacturing, project furniture, Şehzade, Şehzade Furniture"
+    },
+    "product": {
+      "title": "Product Details | ŞEHZADE Furniture",
+      "description": "ŞEHZADE manufactures solid oak chairs, walnut tables, bouclé armchairs, bar stools and special project furniture for luxury hotels, restaurants and private residences.",
+      "keywords": "furniture manufacturer, Scandinavian furniture, solid oak chair, luxury armchair, hotel furniture manufacturing, project furniture, Şehzade, Şehzade Furniture"
+    }
+  },
+  "header": {
+    "logoAlt": "Şehzade Furniture",
+    "nav": {
+      "home": "Home",
+      "products": "Products",
+      "about": "About Us",
+      "projects": "Projects",
+      "contact": "Contact"
+    },
+    "megaMenu": {
+      "columns": {
+        "bedroom": "Bedroom",
+        "dining": "Dining Room",
+        "youth": "Youth Room",
+        "single": "Individual Products"
+      },
+      "items": {
+        "bedroomSets": "Bedroom Sets",
+        "bedFrame": "Bed Frame & Box Spring",
+        "nightstand": "Nightstand",
+        "dresserWardrobe": "Dresser & Wardrobe",
+        "diningSets": "Dining Room Sets",
+        "diningTables": "Dining Tables",
+        "chairs": "Chairs",
+        "buffet": "Sideboard & Display Cabinet",
+        "youthSet": "Youth Room Set",
+        "desk": "Desk",
+        "dresser": "Dresser",
+        "cabinet": "Cabinet",
+        "armchairs": "Armchair & Armchairs",
+        "coffeeTable": "Coffee Table",
+        "mirror": "Mirror",
+        "woodenAccessories": "Wooden Accessories"
+      }
+    },
+    "searchTitle": "Search Catalog",
+    "catalog": "Catalog",
+    "installation": "Installation",
+    "menu": "Menu"
+  },
+  "home": {
+    "hero": {
+      "tag": "30+ YEARS OF EXPERIENCE",
+      "title": "Design Your Living Space",
+      "subtitle": "Create custom wardrobe systems by combining different modules as you wish. Choose, combine, design.",
+      "ctaPrimary": "Discover Products",
+      "ctaSecondary": "Discover ŞEHZADE"
+    },
+    "catalogs": {
+      "subtitle": "Explore our collections.",
+      "title": "Our Catalogs"
+    },
+    "about": {
+      "title": "ABOUT US",
+      "p1": "With over 30 years of industry experience, Şehzade Mobilya offers furniture solutions that bring comfort, aesthetics and quality to living spaces. Since its founding, our company has made customer satisfaction its core principle; it brings together modern design understanding and superior craftsmanship in bed, bed frame, headboard and complementary furniture products.",
+      "p2": "Using high-quality materials and up-to-date production technologies at every stage of production, Şehzade Mobilya provides reliable solutions to both individual and corporate customers with its durable, stylish and functional products. Following changing life trends closely and developing innovative designs, our company aims to make living spaces more comfortable with its product range suitable for every taste and need.",
+      "p3": "In order to provide the best service to our customers, we diversify our products in a wide range; we offer many model and color options in bed, headboard and decoration products. You too bring Şehzade Mobilya quality to your living spaces and discover comfort and elegance together."
+    },
+    "productsModal": {
+      "tag": "Featured Designs",
+      "title": "Scandinavian Product Collection",
+      "subtitle": "Solid oak chairs, walnut dining tables, bouclé armchairs and outdoor designs."
+    },
+    "projectsModal": {
+      "tag": "International Portfolio",
+      "title": "Completed Architectural Projects",
+      "subtitle": "5-star hotels, Michelin-starred restaurants and luxury residential projects."
+    },
+    "quickViewModal": {
+      "title": "Detailed View"
+    },
+    "searchModal": {
+      "title": "Search Products in Catalog",
+      "placeholder": "Search chairs, walnut tables, bouclé armchairs..."
+    },
+    "catalogModal": {
+      "title": "Download 2026 Product Catalog",
+      "description": "Our 84-page comprehensive architectural catalog containing technical drawings, detailed measurement schemas, wood stain cards and load test certificates.",
+      "namePlaceholder": "Your Name Surname or Company Title",
+      "emailPlaceholder": "Your Corporate Email Address",
+      "button": "Download PDF Catalog (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Product Installation Video",
+      "description": "Step-by-step easy assembly and detailed guide video for your ŞEHZADE furniture."
+    },
+    "videoFallback": "Your browser does not support video playback.",
+    "whatsappModal": {
+      "title": "WhatsApp Order Details",
+      "description": "Your order details have been prepared. You can be redirected to WhatsApp or copy the order text and send a direct message.",
+      "button": "Open and Send on WhatsApp →",
+      "copyButton": "📋 Copy Order Text",
+      "directLine": "Direct Customer Line:"
+    },
+    "mobile": {
+      "drawer": {
+        "searchPlaceholder": "Search products...",
+        "categoriesLabel": "Categories",
+        "allSuffix": "All →",
+        "projects": "🏛️ Architectural Projects",
+        "about": "📖 About Us",
+        "contact": "📞 Contact",
+        "installation": "Installation",
+        "catalog": "📄 Download 2026 Catalog"
+      },
+      "bottom": {
+        "products": "Products",
+        "home": "Home",
+        "projects": "Projects",
+        "whatsapp": "WhatsApp"
+      }
+    }
+  },
+  "products": {
+    "heading": "Products",
+    "count": " products",
+    "sidebarTitle": "Categories",
+    "mobile": {
+      "bottom": {
+        "products": "Products",
+        "home": "Home",
+        "projects": "Projects",
+        "whatsapp": "WhatsApp"
+      },
+      "toggle": "Categories",
+      "header": "Categories",
+      "all": "All Products",
+      "categories": {
+        "bedroom": "Bedroom",
+        "dining": "Dining Room",
+        "diningSets": "Dining Room Sets",
+        "diningTables": "Dining Tables",
+        "chairs": "Chairs",
+        "youth": "Youth Room",
+        "youthSet": "Youth Room Set",
+        "desk": "Desk",
+        "dresser": "Dresser",
+        "cabinet": "Cabinet",
+        "nightstand": "Nightstand",
+        "single": "Individual Products"
+      },
+      "drawer": {
+        "searchPlaceholder": "Search products...",
+        "categoriesLabel": "Categories",
+        "allSuffix": "All →",
+        "projects": "🏛️ Architectural Projects",
+        "about": "📖 About Us",
+        "contact": "📞 Contact",
+        "installation": "Installation",
+        "catalog": "📄 Download 2026 Catalog"
+      }
+    },
+    "productsModal": {
+      "tag": "Featured Designs",
+      "title": "Scandinavian Product Collection",
+      "subtitle": "Solid oak chairs, walnut dining tables, bouclé armchairs and outdoor designs."
+    },
+    "projectsModal": {
+      "tag": "International Portfolio",
+      "title": "Completed Architectural Projects",
+      "subtitle": "5-star hotels, Michelin-starred restaurants and luxury residential projects."
+    },
+    "quickViewModal": {
+      "title": "Detailed View"
+    },
+    "searchModal": {
+      "title": "Search Products in Catalog",
+      "placeholder": "Search chairs, walnut tables, bouclé armchairs..."
+    },
+    "catalogModal": {
+      "title": "Download 2026 Product Catalog",
+      "description": "Our 84-page comprehensive architectural catalog containing technical drawings, detailed measurement schemas, wood stain cards and load test certificates.",
+      "namePlaceholder": "Your Name Surname or Company Title",
+      "emailPlaceholder": "Your Corporate Email Address",
+      "button": "Download PDF Catalog (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Product Installation Video",
+      "description": "Step-by-step easy assembly and detailed guide video for your ŞEHZADE furniture."
+    },
+    "videoFallback": "Your browser does not support video playback.",
+    "whatsappModal": {
+      "title": "WhatsApp Order Details",
+      "description": "Your order details have been prepared. You can be redirected to WhatsApp or copy the order text and send a direct message.",
+      "button": "Open and Send on WhatsApp →",
+      "copyButton": "📋 Copy Order Text",
+      "directLine": "Direct Customer Line:"
+    }
+  },
+  "product": {
+    "title": "Product Details | ŞEHZADE Furniture",
+    "productsModal": {
+      "tag": "Featured Designs",
+      "title": "Scandinavian Product Collection",
+      "subtitle": "Solid oak chairs, walnut dining tables, bouclé armchairs and outdoor designs."
+    },
+    "projectsModal": {
+      "tag": "International Portfolio",
+      "title": "Completed Architectural Projects",
+      "subtitle": "5-star hotels, Michelin-starred restaurants and luxury residential projects."
+    },
+    "quickViewModal": {
+      "title": "Detailed View"
+    },
+    "searchModal": {
+      "title": "Search Products in Catalog",
+      "placeholder": "Search chairs, walnut tables, bouclé armchairs..."
+    },
+    "catalogModal": {
+      "title": "Download 2026 Product Catalog",
+      "description": "Our 84-page comprehensive architectural catalog containing technical drawings, detailed measurement schemas, wood stain cards and load test certificates.",
+      "namePlaceholder": "Your Name Surname or Company Title",
+      "emailPlaceholder": "Your Corporate Email Address",
+      "button": "Download PDF Catalog (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Product Installation Video",
+      "description": "Step-by-step easy assembly and detailed guide video for your ŞEHZADE furniture."
+    },
+    "videoFallback": "Your browser does not support video playback.",
+    "whatsappModal": {
+      "title": "WhatsApp Order Details",
+      "description": "Your order details have been prepared. You can be redirected to WhatsApp or copy the order text and send a direct message.",
+      "button": "Open and Send on WhatsApp →",
+      "copyButton": "📋 Copy Order Text",
+      "directLine": "Direct Customer Line:"
+    },
+    "mobile": {
+      "drawer": {
+        "searchPlaceholder": "Search products...",
+        "categoriesLabel": "Categories",
+        "allSuffix": "All →",
+        "projects": "🏛️ Architectural Projects",
+        "about": "📖 About Us",
+        "contact": "📞 Contact",
+        "installation": "Installation",
+        "catalog": "📄 Download 2026 Catalog"
+      },
+      "bottom": {
+        "products": "Products",
+        "home": "Home",
+        "projects": "Projects",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "detail": {
+      "backToAll": "Back to All Products",
+      "inCategory": "in",
+      "leadTime": "Production Time:",
+      "technicalSpecs": "Technical Specifications",
+      "width": "Width",
+      "height": "Height",
+      "depth": "Depth",
+      "materials": "Materials",
+      "whatsappOrder": "Send WhatsApp Order Request",
+      "relatedProducts": "Similar Products",
+      "notFound": "Product Not Found",
+      "notFoundMessage": "The product you are looking for may have been removed or moved."
+    }
+  },
+  "footer": {
+    "brandName": "ŞEHZADE",
+    "aboutBlurb": "First-class Scandinavian furniture manufacturer producing solid oak, black walnut and special project flooring for international hotels, restaurants and architectural projects.",
+    "whatsappTitle": "WhatsApp Contact",
+    "emailTitle": "Send Email",
+    "quickMenu": "Quick Menu",
+    "links": {
+      "home": "Home",
+      "productCatalog": "Product Catalog",
+      "legacy": "Our Legacy & Art",
+      "completedProjects": "Completed Projects",
+      "categories": "Product Categories",
+      "factory": "Factory & Headquarters",
+      "contact": "Contact"
+    },
+    "categories": {
+      "bedroom": "Bedroom",
+      "dining": "Dining Room",
+      "youth": "Youth Room",
+      "single": "Individual Products"
+    },
+    "address": "Çobançeşme Mahallesi Sanayi Caddesi No: 70 Acar Sanayi zemin kat No: 1 Bahçelievler İstanbul",
+    "phone": "+90 552 579 51 51",
+    "email": "info@sehzademobilya.com.tr",
+    "hoursLabel": "Business Hours:",
+    "hours": {
+      "weekdays": "Monday – Friday: 08:30 – 19:00",
+      "saturday": "Saturday: 08:30 – 15:00",
+      "sunday": "Sunday: Closed"
+    },
+    "copyright": "© 2026 ŞEHZADE Furniture Industry and Trade Inc. All rights reserved.",
+    "fsc": "FSC Certified Wood",
+    "iso": "ISO 9001 Quality Certified"
+  }
+}

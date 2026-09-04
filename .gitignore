@@ -1,0 +1,21 @@
+# Reference & scratch work kept out of the repository
+reference/
+scratch/
+
+# Dependencies
+node_modules/
+
+# Next.js, OpenNext, Wrangler, and test output
+.next/
+.open-next/
+.wrangler/
+coverage/
+*.tsbuildinfo
+
+# Local environment values must never be committed
+.env*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db

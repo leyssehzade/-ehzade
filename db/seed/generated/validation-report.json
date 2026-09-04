@@ -1,0 +1,896 @@
+{
+  "absentAssets": [],
+  "counts": {
+    "categories": 12,
+    "districts": 972,
+    "externalProjectMedia": 6,
+    "localProductMedia": 188,
+    "materials": 24,
+    "productImageAssociations": 220,
+    "productMaterialAssociations": 343,
+    "projectImageAssociations": 6,
+    "projectProductAssociations": 6,
+    "provinces": 81,
+    "sourceProducts": 135,
+    "sourceProjects": 3,
+    "sourceStores": 12
+  },
+  "duplicateIds": {
+    "category": [],
+    "material": [],
+    "media": [],
+    "product": [],
+    "project": [],
+    "store": []
+  },
+  "duplicateProductIds": [],
+  "errors": [],
+  "galleryCardinalityCounts": {
+    "1": 88,
+    "2": 26,
+    "3": 12,
+    "4": 1,
+    "5": 8
+  },
+  "globalOrphanProductAssets": [],
+  "incompleteTranslationFields": [],
+  "incorrectLeadTimes": [],
+  "invalidCoordinates": [],
+  "invalidFeaturedProducts": [],
+  "invalidIds": [],
+  "invalidMaterialPositions": [],
+  "invalidMediaMetadata": [],
+  "invalidPhones": [],
+  "invalidProductGalleries": [],
+  "invalidProjectPositions": [],
+  "invalidSortOrders": [],
+  "localeParity": {
+    "duplicateKeys": [],
+    "leafCount": 229,
+    "localeMissing": {
+      "ar": [],
+      "en": [],
+      "tr": []
+    },
+    "mismatchedTypes": [],
+    "sourceDuplicateKeysRepaired": []
+  },
+  "missingRequiredProductFields": [],
+  "pendingMediaMigrations": [
+    {
+      "id": "media-asli-takim-dbaa94f68f1f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-asli-09ffb8b1eb58",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-asli-440828b24ee3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-asli-e800b72df471",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-asli-6cc34f7a6387",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-atlas-takim-260398531676",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-atlas-509410fb7cd5",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-atlas-60c5f76d9901",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-atlas-984abcbb4a1c",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-atlas-367afdad526f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-bulut-takim-312a4b1a2e44",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-bulut-f66cde181c08",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-bulut-f399437ce38d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-bulut-3c0d7abb7f32",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-bulut-33af51028089",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-eylul-takim-0a40d7a68f9b",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-eylul-26801fd8ab8e",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-eylul-13e7c0d39cbf",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-eylul-30ca714f2a84",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-eylul-4be5c7665327",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-nefes-takim-17bc0dfd50fe",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-nefes-cee9035240c0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-nefes-fbbea8e26c93",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-nefes-a86d94a695c6",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-nefes-a8006e3746c8",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tuna-takim-66a3217164e4",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-tuna-cdbaa8ff2784",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-tuna-b0165d7aeeef",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-tuna-2f4a948a7738",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-tuna-5034853fca58",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-zeyd-takim-47782da278c3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-zeyd-047bc406397f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-zeyd-9e8d26cb2361",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-zeyd-e475d89b12c1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-zeyd-35d294e63569",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-ozlem-takim-b9af96af4b11",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-dolap-ozlem-7eb08cf40368",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-sifonyer-ozlem-9a91a6bed4f1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-komodin-ozlem-4ad0a1add1e9",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pc-ozlem-709aaf144fb6",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-asil-sandalye-efa3006a7542",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-begonya-sandalye-be5c2c16b1a3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-han-sandalye-6fde1b10a416",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lumi-sandalye-46b8728cbe79",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milas-sandalye-3670ac69283e",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-naturel-sandalye-9561776bc286",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-neva-sandalye-d0a40508463a",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-rana-sandalye-bb2b686e2141",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-viona-sandalye-b511cb1e09d8",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-asil-masa-1-4ec75b9d4efe",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-asil-masa-2-d65be0287251",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-asil-masa-3-578473ba700b",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-begonya-masa-1-bae59693fa01",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-begonya-masa-2-002c641b1d3f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-begonya-masa-3-ca60bdeda1c2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-han-masa-1-a9f9dfaf0d22",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-han-masa-2-bdfe9d8f9181",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-han-masa-3-ac8003ef8688",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lumi-masa-1-b67087d734eb",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lumi-masa-2-6958b40da5d5",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lumi-masa-3-a520733f8ed4",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milas-masa-1-2b31390579c2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milas-masa-2-deb45a263712",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milas-masa-3-9940a6e39b56",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-naturel-masa-1-e329cbdac899",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-naturel-masa-2-cb926de2c349",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-naturel-masa-3-13efd120b473",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-neva-masa-1-32ee8c1b7cfd",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-neva-masa-2-14e8a5c15dc3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-neva-masa-3-c021ecffc111",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-rana-masa-1-fa7d01b3d932",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-rana-masa-2-a07f9c1fceb2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-rana-masa-3-d1821ca65242",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-viona-masa-1-7cae893bd657",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-viona-masa-2-36f88c6b7d33",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-viona-masa-3-a36c22daf9d8",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-zenit-masa-1-46f1dc2c81de",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-zenit-masa-2-d52abe794a71",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-zenit-masa-3-4c4171ad0405",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-aladag-aa70ebc1b724",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-alena-b27f56cfa7a5",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-altay-fbe475789112",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-armoni-feaba5e43ad2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-atlantik-61bea6db8d64",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-ayisigi-8023cd2f6f8c",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-babil-702f57bb12c6",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-bahar-5ae9ff2b1867",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-bozkir-5549bf663348",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-cezayir-c5ce70ddf0ff",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-deniz-414168f676e4",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-duru-1ed8ee7f42e9",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-efsun-96362a41324e",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-elisa-289f9d06f185",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-firuze-d93b59b90042",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-gala-5827e2e0b5ad",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-goksu-f25f5f42a0d0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-guney-fc840eb39fdd",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-icon-adf0c65fa6ed",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lizbon-66f0aec73909",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-loft-7cba505fe0ed",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lotus-3887eb3ac2e6",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-lova-6beaa02107b4",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-marsilya-67818b0442e3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-melisa-4206503c7a57",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-mila-9db88fe34b57",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milenyum-836630593e42",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-milano-14cdf6b492f7",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-nahita-03e729d564d3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-nevada-e45653cbf4ee",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-nova-fb3f0f255141",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-okaliptus-1187bd133865",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-olimpos-8227ed5b42ad",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-osmanli-c62b789e184c",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-paris-6824936dd465",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-pirlanta-7dbd4071a1c7",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-rana-c4078786f493",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-temmuz-32e14c891b22",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-truva-1cb9c55b51cb",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-valentin-d750172ee6b5",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-velora-e873d2af90b1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-vera-30bb95bb60c3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-zirve-2f46e6784624",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-uskudar-3f831e6350e0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-isil-fe14283270de",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-alacati-1-c835621aa0d2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-alacati-2-108c309f962b",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-3-kapili-1-c0405acc334a",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-3-kapili-2-caac75134c49",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-4-kapili-1-ef1c7ad8a556",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-4-kapili-2-833473056835",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-5-kapili-1-c0fbb161ecc8",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-5-kapili-2-f07ccc1b13b0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-6-kapili-1-918950ec6924",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlantik-6-kapili-2-c886b1c028bb",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlas-1-88cb3dda3d60",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-atlas-2-9c6034f6c4f6",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-3-kapili-1-581e9e033c68",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-3-kapili-2-2755cc2bc4f2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-4-kapili-1-819082d5c294",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-4-kapili-2-edb9511dd2a4",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-5-kapili-1-8a600400a4ef",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-barcelona-5-kapili-2-ec45f7b9a84e",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ege-1-03798553d185",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ege-2-422cc7ea91a0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ege-3-3a1a13ed7049",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-evrim-1-a8c28c51a086",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-evrim-2-e824c3fb95a1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-harbiye-1-dcd6090d809d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-harbiye-2-5f6f2a81d65d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ihlamur-1-5d3a2c0a43c1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ihlamur-2-88b49de07bc3",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-iklim-1-04beab386dbc",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-igde-1-cbe5a2f2182d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-igde-2-cb284f5c910a",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ladin-1-a89fe59647e1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mango-1-c183ba22cb6b",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mango-2-701524630749",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mango-3-b3459648fd27",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-manolya-1-3492bcd234cb",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-manolya-2-a224a8007392",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-3-kapili-1-06d3a45a286f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-3-kapili-2-2105cc072cf0",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-4-kapili-1-9605c0025c93",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-4-kapili-2-c8174e7890a1",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-5-1-6adb4c8edaad",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-5-2-a1327914c881",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-6-kapili-1-e230e4c9fce2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-mira-6-kapili-2-7d9193885223",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nefes-1-b5b53e0a4140",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nefes-2-74e5ea960916",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-3-kapili-1-11c41111f622",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-3-kapili-2-98515aed4131",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-4-kapili-1-26f47a75852f",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-4-kapili-2-e50617e6895d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-5-kapili-1-54e7ee15edb5",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-5-kapili-2-2b9c62e1e07c",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-6-kapili-1-b9b12f523cee",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-nur-6-kapili-2-e8498cd01ee9",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-payas-1-0ea868def44b",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-payas-2-0e0e37d46487",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ruzgar-1-5e64895abf19",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ruzgar-2-367b572c679d",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ruzgar-3-8cbe546acd48",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-ruzgar-4-e0e6143b4d31",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-selvi-1-372b10d4e3b7",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-selvi-2-95c72102cca9",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-safak-1-195a9f2181b2",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-tekil-safak-2-e1fb4c5f7115",
+      "migrationStatus": "pending-upload"
+    },
+    {
+      "id": "media-project-external-f44a7c1b3644",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    },
+    {
+      "id": "media-project-external-c02a2334981f",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    },
+    {
+      "id": "media-project-external-186f389ccd2b",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    },
+    {
+      "id": "media-project-external-0d97274df160",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    },
+    {
+      "id": "media-project-external-9ad949683750",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    },
+    {
+      "id": "media-project-external-156a184be2cc",
+      "migrationStatus": "requires-owner-approved-r2-replacement-or-remote-approval"
+    }
+  ],
+  "readyForD1Apply": false,
+  "section15Repairs": [
+    "Recovered English and Arabic ZENİT product text from the product copy misplaced on proj-grand-hotel-istanbul.",
+    "Derived complete localized dimensions for all 59 products from authoritative Turkish dimensions.",
+    "Normalized lead_time_hours to 24 and supplied tr/en/ar presentation values.",
+    "Discarded corrupt project i18n and supplied complete faithful tr/en/ar project rows.",
+    "Merged the duplicate Arabic products.mobile objects and reject all duplicate keys in generated JSON.",
+    "Added the 11 missing Turkish/English products.* messages and achieved exact key/type parity.",
+    "Added owner-approved temporary Store Finder UI labels without changing audited store facts or activation rows.",
+    "Normalized localized category and material entities with complete locale rows."
+  ],
+  "sourceCategoryCounts": {
+    "Dolap": 8,
+    "Genç Odası Takımı": 8,
+    "Komodin": 8,
+    "Sandalyeler": 9,
+    "Tekli Ürünler": 31,
+    "Yatak Odası": 45,
+    "Yemek Masaları": 10,
+    "Çalışma Masası": 8,
+    "Şifonyer": 8
+  },
+  "translationCoverage": {
+    "category": {
+      "entities": 12,
+      "incomplete": [],
+      "rows": 36
+    },
+    "material": {
+      "entities": 24,
+      "incomplete": [],
+      "rows": 72
+    },
+    "media": {
+      "entities": 194,
+      "incomplete": [],
+      "rows": 582
+    },
+    "product": {
+      "entities": 135,
+      "incomplete": [],
+      "rows": 405
+    },
+    "project": {
+      "entities": 3,
+      "incomplete": [],
+      "rows": 9
+    },
+    "store": {
+      "entities": 12,
+      "incomplete": [],
+      "rows": 36
+    }
+  },
+  "unlistedInProductData": [
+    "images/urunler/hero-main.jpeg"
+  ],
+  "unresolvedReferences": [],
+  "valid": true
+}

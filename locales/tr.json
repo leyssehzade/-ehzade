@@ -1,0 +1,314 @@
+{
+  "siteName": "ŞEHZADE",
+  "meta": {
+    "home": {
+      "title": "ŞEHZADE — El İşçiliği İskandinav Lüks Mobilya Üreticisi",
+      "description": "ŞEHZADE, lüks oteller, restoranlar ve özel konutlar için masif meşe sandalye, ceviz masa, buklet berjer, bar sandalyesi ve özel proje mobilyaları imal eder.",
+      "keywords": "mobilya üreticisi, İskandinav mobilya, masif meşe sandalye, lüks berjer, otel mobilyası imalatı, proje mobilyası, Şehzade, Şehzade Mobilya"
+    },
+    "products": {
+      "title": "Ürün Koleksiyonu | ŞEHZADE Mobilya",
+      "description": "ŞEHZADE, lüks oteller, restoranlar ve özel konutlar için masif meşe sandalye, ceviz masa, buklet berjer, bar sandalyesi ve özel proje mobilyaları imal eder.",
+      "keywords": "mobilya üreticisi, İskandinav mobilya, masif meşe sandalye, lüks berjer, otel mobilyası imalatı, proje mobilyası, Şehzade, Şehzade Mobilya"
+    },
+    "product": {
+      "title": "Ürün Detayı | ŞEHZADE Mobilya",
+      "description": "ŞEHZADE, lüks oteller, restoranlar ve özel konutlar için masif meşe sandalye, ceviz masa, buklet berjer, bar sandalyesi ve özel proje mobilyaları imal eder.",
+      "keywords": "mobilya üreticisi, İskandinav mobilya, masif meşe sandalye, lüks berjer, otel mobilyası imalatı, proje mobilyası, Şehzade, Şehzade Mobilya"
+    }
+  },
+  "header": {
+    "logoAlt": "Şehzade Mobilya",
+    "nav": {
+      "home": "Anasayfa",
+      "products": "Ürünler",
+      "about": "Hakkımızda",
+      "projects": "Projeler",
+      "contact": "İletişim"
+    },
+    "megaMenu": {
+      "columns": {
+        "bedroom": "Yatak Odası",
+        "dining": "Yemek Odası",
+        "youth": "Genç Odası",
+        "single": "Tekli Ürünler"
+      },
+      "items": {
+        "bedroomSets": "Yatak Odası Takımları",
+        "bedFrame": "Karyola & Baza",
+        "nightstand": "Komodin",
+        "dresserWardrobe": "Şifonyer & Gardırop",
+        "diningSets": "Yemek Odası Takımları",
+        "diningTables": "Yemek Masaları",
+        "chairs": "Sandalyeler",
+        "buffet": "Büfe & Vitrin",
+        "youthSet": "Genç Odası Takımı",
+        "desk": "Çalışma Masası",
+        "dresser": "Şifonyer",
+        "cabinet": "Dolap",
+        "armchairs": "Berjer & Koltuklar",
+        "coffeeTable": "Orta Sehpa",
+        "mirror": "Ayna",
+        "woodenAccessories": "Ahşap Aksesuarlar"
+      }
+    },
+    "searchTitle": "Katalogda Ara",
+    "catalog": "Katalog",
+    "installation": "Kurulum",
+    "menu": "Menü"
+  },
+  "home": {
+    "hero": {
+      "tag": "30+ YILLIK DENEYİM",
+      "title": "Yaşam Alanınızı Siz Tasarlayın",
+      "subtitle": "Birbirinden farklı modülleri dilediğiniz gibi bir araya getirerek size özel dolap sistemleri oluşturun. Seçin, birleştirin, tasarlayın.",
+      "ctaPrimary": "Ürünleri Keşfet",
+      "ctaSecondary": "ŞEHZADE'yi Keşfet"
+    },
+    "catalogs": {
+      "subtitle": "Koleksiyonlarımızı keşfedin.",
+      "title": "Kataloglarımız"
+    },
+    "about": {
+      "title": "HAKKIMIZDA",
+      "p1": "30 yılı aşkın sektör tecrübesiyle Şehzade Mobilya, yaşam alanlarına konfor, estetik ve kalite kazandıran mobilya çözümleri sunmaktadır. Kurulduğu günden bu yana müşteri memnuniyetini temel ilke edinen firmamız; yatak, baza, başlık ve tamamlayıcı mobilya ürünlerinde modern tasarım anlayışını üstün işçilikle bir araya getirmektedir.",
+      "p2": "Üretimin her aşamasında kaliteli malzemeler ve güncel üretim teknolojilerini kullanan Şehzade Mobilya, dayanıklı, şık ve fonksiyonel ürünleriyle hem bireysel hem de kurumsal müşterilerine güvenilir çözümler sunmaktadır. Değişen yaşam trendlerini yakından takip ederek yenilikçi tasarımlar geliştiren firmamız, her zevke ve ihtiyaca uygun ürün yelpazesiyle yaşam alanlarını daha konforlu hale getirmeyi hedeflemektedir.",
+      "p3": "Müşterilerimize en iyi hizmeti sunabilmek adına ürünlerimizi geniş bir yelpazede çeşitlendiriyor; baza, yatak, başlık ve dekorasyon ürünlerinde birçok model ve renk seçeneği sunuyoruz. Siz de Şehzade Mobilya kalitesini yaşam alanlarınıza taşıyın, konforu ve zarafeti birlikte keşfedin."
+    },
+    "productsModal": {
+      "tag": "Öne Çıkan Tasarımlar",
+      "title": "İskandinav Ürün Koleksiyonu",
+      "subtitle": "Masif meşe sandalyeler, ceviz yemek masaları, buklet berjerler ve dış mekan tasarımları."
+    },
+    "projectsModal": {
+      "tag": "Uluslararası Portföy",
+      "title": "Tamamlanan Mimari Projeler",
+      "subtitle": "5 yıldızlı oteller, Michelin yıldızlı restoranlar ve lüks konut projeleri."
+    },
+    "quickViewModal": {
+      "title": "Detaylı İnceleme"
+    },
+    "searchModal": {
+      "title": "Katalogda Ürün Arayın",
+      "placeholder": "Sandalye, ceviz masa, buklet berjer ara..."
+    },
+    "catalogModal": {
+      "title": "2026 Ürün Kataloğunu İndirin",
+      "description": "Teknik çizimler, detaylı ölçü şemaları, ahşap cila kartelaları ve yük testi sertifikalarını içeren 84 sayfalık kapsamlı mimari kataloğumuz.",
+      "namePlaceholder": "Adınız Soyadınız veya Firma Ünvanı",
+      "emailPlaceholder": "Kurumsal E-Posta Adresiniz",
+      "button": "PDF Kataloğu İndir (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Ürün Kurulum Videosu",
+      "description": "ŞEHZADE Mobilya ürünlerinizin adım adım kolay montaj ve detaylı rehber videosu."
+    },
+    "videoFallback": "Tarayıcınız video oynatmayı desteklemiyor.",
+    "whatsappModal": {
+      "title": "WhatsApp Sipariş Detayı",
+      "description": "Sipariş detaylarınız hazırlandı. WhatsApp'a yönlenebilir veya sipariş metnini kopyalayıp doğrudan mesaj atabilirsiniz.",
+      "button": "WhatsApp'ta Aç ve Gönder →",
+      "copyButton": "📋 Sipariş Metnini Kopyala",
+      "directLine": "Doğrudan Müşteri Hattı:"
+    },
+    "mobile": {
+      "drawer": {
+        "searchPlaceholder": "Ürün ara...",
+        "categoriesLabel": "Kategoriler",
+        "allSuffix": "Tümü →",
+        "projects": "🏛️ Mimari Projeler",
+        "about": "📖 Hakkımızda",
+        "contact": "📞 İletişim",
+        "installation": "Kurulum",
+        "catalog": "📄 2026 Kataloğunu İndir"
+      },
+      "bottom": {
+        "products": "Ürünler",
+        "home": "Anasayfa",
+        "projects": "Projeler",
+        "whatsapp": "WhatsApp"
+      }
+    }
+  },
+  "products": {
+    "heading": "Ürünler",
+    "count": " ürün",
+    "sidebarTitle": "Kategoriler",
+    "mobile": {
+      "bottom": {
+        "products": "Ürünler",
+        "home": "Anasayfa",
+        "projects": "Projeler",
+        "whatsapp": "WhatsApp"
+      },
+      "toggle": "Kategoriler",
+      "header": "Kategoriler",
+      "all": "Tüm Ürünler",
+      "categories": {
+        "bedroom": "Yatak Odası",
+        "dining": "Yemek Odası",
+        "diningSets": "Yemek Odası Takımları",
+        "diningTables": "Yemek Masaları",
+        "chairs": "Sandalyeler",
+        "youth": "Genç Odası",
+        "youthSet": "Genç Odası Takımı",
+        "desk": "Çalışma Masası",
+        "dresser": "Şifonyer",
+        "cabinet": "Dolap",
+        "nightstand": "Komodin",
+        "single": "Tekli Ürünler"
+      },
+      "drawer": {
+        "searchPlaceholder": "Ürün ara...",
+        "categoriesLabel": "Kategoriler",
+        "allSuffix": "Tümü →",
+        "projects": "🏛️ Mimari Projeler",
+        "about": "📖 Hakkımızda",
+        "contact": "📞 İletişim",
+        "installation": "Kurulum",
+        "catalog": "📄 2026 Kataloğunu İndir"
+      }
+    },
+    "productsModal": {
+      "tag": "Öne Çıkan Tasarımlar",
+      "title": "İskandinav Ürün Koleksiyonu",
+      "subtitle": "Masif meşe sandalyeler, ceviz yemek masaları, buklet berjerler ve dış mekan tasarımları."
+    },
+    "projectsModal": {
+      "tag": "Uluslararası Portföy",
+      "title": "Tamamlanan Mimari Projeler",
+      "subtitle": "5 yıldızlı oteller, Michelin yıldızlı restoranlar ve lüks konut projeleri."
+    },
+    "quickViewModal": {
+      "title": "Detaylı İnceleme"
+    },
+    "searchModal": {
+      "title": "Katalogda Ürün Arayın",
+      "placeholder": "Sandalye, ceviz masa, buklet berjer ara..."
+    },
+    "catalogModal": {
+      "title": "2026 Ürün Kataloğunu İndirin",
+      "description": "Teknik çizimler, detaylı ölçü şemaları, ahşap cila kartelaları ve yük testi sertifikalarını içeren 84 sayfalık kapsamlı mimari kataloğumuz.",
+      "namePlaceholder": "Adınız Soyadınız veya Firma Ünvanı",
+      "emailPlaceholder": "Kurumsal E-Posta Adresiniz",
+      "button": "PDF Kataloğu İndir (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Ürün Kurulum Videosu",
+      "description": "ŞEHZADE Mobilya ürünlerinizin adım adım kolay montaj ve detaylı rehber videosu."
+    },
+    "videoFallback": "Tarayıcınız video oynatmayı desteklemiyor.",
+    "whatsappModal": {
+      "title": "WhatsApp Sipariş Detayı",
+      "description": "Sipariş detaylarınız hazırlandı. WhatsApp'a yönlenebilir veya sipariş metnini kopyalayıp doğrudan mesaj atabilirsiniz.",
+      "button": "WhatsApp'ta Aç ve Gönder →",
+      "copyButton": "📋 Sipariş Metnini Kopyala",
+      "directLine": "Doğrudan Müşteri Hattı:"
+    }
+  },
+  "product": {
+    "title": "Ürün Detayı | ŞEHZADE Mobilya",
+    "productsModal": {
+      "tag": "Öne Çıkan Tasarımlar",
+      "title": "İskandinav Ürün Koleksiyonu",
+      "subtitle": "Masif meşe sandalyeler, ceviz yemek masaları, buklet berjerler ve dış mekan tasarımları."
+    },
+    "projectsModal": {
+      "tag": "Uluslararası Portföy",
+      "title": "Tamamlanan Mimari Projeler",
+      "subtitle": "5 yıldızlı oteller, Michelin yıldızlı restoranlar ve lüks konut projeleri."
+    },
+    "quickViewModal": {
+      "title": "Detaylı İnceleme"
+    },
+    "searchModal": {
+      "title": "Katalogda Ürün Arayın",
+      "placeholder": "Sandalye, ceviz masa, buklet berjer ara..."
+    },
+    "catalogModal": {
+      "title": "2026 Ürün Kataloğunu İndirin",
+      "description": "Teknik çizimler, detaylı ölçü şemaları, ahşap cila kartelaları ve yük testi sertifikalarını içeren 84 sayfalık kapsamlı mimari kataloğumuz.",
+      "namePlaceholder": "Adınız Soyadınız veya Firma Ünvanı",
+      "emailPlaceholder": "Kurumsal E-Posta Adresiniz",
+      "button": "PDF Kataloğu İndir (24.8 MB)"
+    },
+    "installationModal": {
+      "title": "Ürün Kurulum Videosu",
+      "description": "ŞEHZADE Mobilya ürünlerinizin adım adım kolay montaj ve detaylı rehber videosu."
+    },
+    "videoFallback": "Tarayıcınız video oynatmayı desteklemiyor.",
+    "whatsappModal": {
+      "title": "WhatsApp Sipariş Detayı",
+      "description": "Sipariş detaylarınız hazırlandı. WhatsApp'a yönlenebilir veya sipariş metnini kopyalayıp doğrudan mesaj atabilirsiniz.",
+      "button": "WhatsApp'ta Aç ve Gönder →",
+      "copyButton": "📋 Sipariş Metnini Kopyala",
+      "directLine": "Doğrudan Müşteri Hattı:"
+    },
+    "mobile": {
+      "drawer": {
+        "searchPlaceholder": "Ürün ara...",
+        "categoriesLabel": "Kategoriler",
+        "allSuffix": "Tümü →",
+        "projects": "🏛️ Mimari Projeler",
+        "about": "📖 Hakkımızda",
+        "contact": "📞 İletişim",
+        "installation": "Kurulum",
+        "catalog": "📄 2026 Kataloğunu İndir"
+      },
+      "bottom": {
+        "products": "Ürünler",
+        "home": "Anasayfa",
+        "projects": "Projeler",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "detail": {
+      "backToAll": "Tüm Ürünlere Dön",
+      "inCategory": "kategorisinde",
+      "leadTime": "İmalat Süresi:",
+      "technicalSpecs": "Teknik Ölçüler",
+      "width": "Genişlik",
+      "height": "Yükseklik",
+      "depth": "Derinlik",
+      "materials": "Malzemeler",
+      "whatsappOrder": "WhatsApp ile Sipariş Talebi Gönder",
+      "relatedProducts": "Benzer Ürünler",
+      "notFound": "Ürün Bulunamadı",
+      "notFoundMessage": "Aradığınız ürün kaldırılmış veya taşınmış olabilir."
+    }
+  },
+  "footer": {
+    "brandName": "ŞEHZADE",
+    "aboutBlurb": "Uluslararası otel, restoran ve mimari projeler için masif meşe, siyah ceviz ve özel proje döşemeleri üreten birinci sınıf İskandinav mobilya imalatçısı.",
+    "whatsappTitle": "WhatsApp İletişim",
+    "emailTitle": "E-Posta Gönder",
+    "quickMenu": "Hızlı Menü",
+    "links": {
+      "home": "Anasayfa",
+      "productCatalog": "Ürün Kataloğu",
+      "legacy": "Mirasımız & Sanatımız",
+      "completedProjects": "Tamamlanan Projeler",
+      "categories": "Ürün Kategorileri",
+      "factory": "Fabrika & Genel Merkez",
+      "contact": "İletişim"
+    },
+    "categories": {
+      "bedroom": "Yatak Odası",
+      "dining": "Yemek Odası",
+      "youth": "Genç Odası",
+      "single": "Tekli Ürünler"
+    },
+    "address": "Çobançeşme Mahallesi Sanayi Caddesi No: 70 Acar Sanayi zemin kat No: 1 Bahçelievler İstanbul",
+    "phone": "+90 552 579 51 51",
+    "email": "info@sehzademobilya.com.tr",
+    "hoursLabel": "İş Saatleri:",
+    "hours": {
+      "weekdays": "Pazartesi – Cuma: 08:30 – 19:00",
+      "saturday": "Cumartesi: 08:30 – 15:00",
+      "sunday": "Pazar: Kapalı"
+    },
+    "copyright": "© 2026 ŞEHZADE Mobilya Sanayi ve Ticaret A.Ş. Tüm hakları saklıdır.",
+    "fsc": "FSC Sertifikalı Ahşap",
+    "iso": "ISO 9001 Kalite Onaylı"
+  }
+}

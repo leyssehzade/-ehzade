@@ -1,0 +1,2282 @@
+{
+  "entries": [
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-asli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-bulut",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-eylul",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-tuna",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-zeyd",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "genc-takim-ozlem",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-asli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-bulut",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-eylul",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-tuna",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-zeyd",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "komodin-ozlem",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-asli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-bulut",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-eylul",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-tuna",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-zeyd",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "sifonyer-ozlem",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-asli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-bulut",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-eylul",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-tuna",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-zeyd",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "pc-ozlem",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-asli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-bulut",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-eylul",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-tuna",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-zeyd",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "dolap-ozlem",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-asil",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-begonya",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-han",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-lumi",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-milas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-naturel",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-neva",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-rana",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-sandalye-viona",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-asil",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-begonya",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-han",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-lumi",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-milas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-naturel",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-neva",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-rana",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-viona",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yemek-masasi-zenit",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-aladag",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-alena",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-altay",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-armoni",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-atlantik",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-ayisigi",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-babil",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-bahar",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-bozkir",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-cezayir",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-deniz",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-duru",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-efsun",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-elisa",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-firuze",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-gala",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-goksu",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-guney",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-icon",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-lizbon",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-loft",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-lotus",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-lova",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-marsilya",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-melisa",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-mila",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-milenyum",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-milano",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-nahita",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-nevada",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-nova",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-okaliptus",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-olimpos",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-osmanli",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-paris",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-pirlanta",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-rana",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-temmuz",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-truva",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-valentin",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-velora",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-vera",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-zirve",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-uskudar",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "yatak-odasi-isil",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "alacati",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "atlantik-3-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "atlantik-4-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "atlantik-5-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "atlantik-6-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "atlas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "barcelona-3-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "barcelona-4-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "barcelona-5-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "ege",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "evrim",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "harbiye",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "ihlamur",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "iklim",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "igde",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "ladin",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "mango",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "manolya",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "mira-3-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "mira-4-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "mira-5",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "mira-6-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "nefes",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "nur-3-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "nur-4-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "nur-5-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "nur-6-kapili",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "payas",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "ruzgar",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "selvi",
+      "recordType": "product"
+    },
+    {
+      "disposition": "not-seeded-as-user-facing-facts",
+      "fields": [
+        "rating",
+        "reviewsCount",
+        "inStock",
+        "weight",
+        "specs",
+        "fabrics"
+      ],
+      "reason": "Legacy-only unused fields require business verification before publication.",
+      "recordId": "safak",
+      "recordType": "product"
+    },
+    {
+      "disposition": "seeded-inactive-with-faithful-translations",
+      "fields": [
+        "title",
+        "category",
+        "location",
+        "year",
+        "scope",
+        "client",
+        "architect",
+        "description",
+        "featuredProducts"
+      ],
+      "reason": "Audited portfolio content appears illustrative and requires owner verification.",
+      "recordId": "proj-grand-hotel-istanbul",
+      "recordType": "project"
+    },
+    {
+      "disposition": "external-relationships-preserved-but-project-seeded-inactive",
+      "fields": [
+        "heroImage",
+        "gallery"
+      ],
+      "reason": "Unsplash rights and R2 replacement or explicit remote-asset approval are unresolved.",
+      "recordId": "proj-grand-hotel-istanbul",
+      "recordType": "project"
+    },
+    {
+      "disposition": "seeded-inactive-with-faithful-translations",
+      "fields": [
+        "title",
+        "category",
+        "location",
+        "year",
+        "scope",
+        "client",
+        "architect",
+        "description",
+        "featuredProducts"
+      ],
+      "reason": "Audited portfolio content appears illustrative and requires owner verification.",
+      "recordId": "proj-villa-ankara",
+      "recordType": "project"
+    },
+    {
+      "disposition": "external-relationships-preserved-but-project-seeded-inactive",
+      "fields": [
+        "heroImage",
+        "gallery"
+      ],
+      "reason": "Unsplash rights and R2 replacement or explicit remote-asset approval are unresolved.",
+      "recordId": "proj-villa-ankara",
+      "recordType": "project"
+    },
+    {
+      "disposition": "seeded-inactive-with-faithful-translations",
+      "fields": [
+        "title",
+        "category",
+        "location",
+        "year",
+        "scope",
+        "client",
+        "architect",
+        "description",
+        "featuredProducts"
+      ],
+      "reason": "Audited portfolio content appears illustrative and requires owner verification.",
+      "recordId": "proj-restoran-izmir",
+      "recordType": "project"
+    },
+    {
+      "disposition": "external-relationships-preserved-but-project-seeded-inactive",
+      "fields": [
+        "heroImage",
+        "gallery"
+      ],
+      "reason": "Unsplash rights and R2 replacement or explicit remote-asset approval are unresolved.",
+      "recordId": "proj-restoran-izmir",
+      "recordType": "project"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-ankara-ayasofya",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-ankara-ayasofya",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-istanbul-avcilar",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-istanbul-avcilar",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-istanbul-kadikoy",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-istanbul-kadikoy",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-izmir-balçova",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-izmir-balcova",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-antalya-konyaalti",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-antalya-konyaalti",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-bursa-nilufer",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-bursa-nilufer",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-outlet-istanbul-esenyurt",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-outlet-istanbul-esenyurt",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-outlet-izmir-alsancak",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-outlet-izmir-alsancak",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-intl-baku",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-intl-baku",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-intl-bukarest",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-intl-bukarest",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-intl-tashkent",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-intl-tashkent",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-inactive-but-owner-approved-for-temporary-ui-placeholder",
+      "fields": [
+        "name",
+        "region_type",
+        "city",
+        "district",
+        "address",
+        "phone",
+        "mobile_phone",
+        "latitude",
+        "longitude"
+      ],
+      "legacyRecordId": "store-intl-doha",
+      "reason": "Owner approved temporary Store Finder testing only; store facts remain unverified and must be replaced or confirmed before production deployment.",
+      "recordId": "store-intl-doha",
+      "recordType": "store"
+    },
+    {
+      "disposition": "seeded-from-audited-source-but-requires-owner-verification",
+      "fields": [
+        "primary_phone_display",
+        "primary_phone_e164",
+        "whatsapp_phone_e164",
+        "contact_email"
+      ],
+      "reason": "The audit requires owner confirmation of public phone and email values.",
+      "recordId": "contact-settings",
+      "recordType": "siteSetting"
+    },
+    {
+      "disposition": "legacy-url-preserved-pending-owner-supplied-r2-document",
+      "fields": [
+        "value"
+      ],
+      "reason": "The catalog source file and owner-controlled destination are unresolved.",
+      "recordId": "catalog-url",
+      "recordType": "siteSetting"
+    },
+    {
+      "disposition": "preserved-in-message-files-but-not-verified-as-business-facts",
+      "fields": [
+        "home.about.p1",
+        "home.about.p2",
+        "home.about.p3",
+        "footer.aboutBlurb",
+        "meta.home.description",
+        "meta.home.keywords",
+        "meta.product.description",
+        "meta.product.keywords",
+        "meta.products.description",
+        "meta.products.keywords",
+        "home.productsModal.subtitle",
+        "product.productsModal.subtitle",
+        "products.productsModal.subtitle",
+        "home.projectsModal.tag",
+        "home.projectsModal.title",
+        "home.projectsModal.subtitle",
+        "product.projectsModal.tag",
+        "product.projectsModal.title",
+        "product.projectsModal.subtitle",
+        "products.projectsModal.tag",
+        "products.projectsModal.title",
+        "products.projectsModal.subtitle"
+      ],
+      "reason": "About, metadata, product-range, and international portfolio claims exceed the populated catalog or otherwise require owner verification.",
+      "recordId": "business-profile-claims",
+      "recordType": "siteMessage"
+    },
+    {
+      "disposition": "preserved-in-message-files-but-not-verified-as-business-facts",
+      "fields": [
+        "footer.fsc",
+        "footer.iso"
+      ],
+      "reason": "FSC and ISO 9001 claims require owner-supplied certification evidence.",
+      "recordId": "certification-claims",
+      "recordType": "siteMessage"
+    },
+    {
+      "disposition": "preserved-in-message-files-but-requires-owner-verification",
+      "fields": [
+        "footer.address",
+        "footer.hours.weekdays",
+        "footer.hours.saturday",
+        "footer.hours.sunday",
+        "footer.copyright",
+        "footer.phone",
+        "footer.email"
+      ],
+      "reason": "Factory address, hours, legal entity wording, and public contact details need confirmation.",
+      "recordId": "factory-and-legal-details",
+      "recordType": "siteMessage"
+    },
+    {
+      "disposition": "preserved-in-message-files-but-requires-owner-verification",
+      "fields": [
+        "home.catalogModal.description",
+        "home.catalogModal.button",
+        "product.catalogModal.description",
+        "product.catalogModal.button",
+        "products.catalogModal.description",
+        "products.catalogModal.button"
+      ],
+      "reason": "Catalog page count, contents, certifications, size, and source file are not verified in the repository.",
+      "recordId": "catalog-claims",
+      "recordType": "siteMessage"
+    }
+  ],
+  "policy": "Store rows remain inactive and are owner-approved only as temporary UI placeholders; their facts must be replaced or confirmed before production deployment. All other entries retain their documented verification requirements."
+}
